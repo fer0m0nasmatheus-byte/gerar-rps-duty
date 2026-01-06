@@ -1,0 +1,5 @@
+{"level":30,"time":"2024-11-22T14:55:25.722Z","pid":29588,"hostname":"TIBROS","msg":"Listening on 54773"}
+{"level":30,"time":"2024-11-22T14:55:26.252Z","pid":29588,"hostname":"TIBROS","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-22T14:55:26.253Z","pid":29588,"hostname":"TIBROS","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-22T14:55:26.262Z","pid":29588,"hostname":"TIBROS","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-22T14:55:26.262Z","pid":29588,"hostname":"TIBROS","msg":"End of node method getBrowserCatalog"}

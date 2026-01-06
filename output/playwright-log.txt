@@ -1,0 +1,17 @@
+{"level":30,"time":"2024-11-14T20:48:59.454Z","pid":28348,"hostname":"TIBROS","msg":"Listening on 53781"}
+{"level":30,"time":"2024-11-14T20:48:59.883Z","pid":28348,"hostname":"TIBROS","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-14T20:48:59.884Z","pid":28348,"hostname":"TIBROS","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-14T20:48:59.890Z","pid":28348,"hostname":"TIBROS","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-14T20:48:59.890Z","pid":28348,"hostname":"TIBROS","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (c:\ProgramData\robocorp\ht\626b74d_b1f3c24_1c0bc041\lib\site-packages\Browser\wrapper\index.js:9470:15)
+    at PlaywrightServer.getActiveBrowser (c:\ProgramData\robocorp\ht\626b74d_b1f3c24_1c0bc041\lib\site-packages\Browser\wrapper\index.js:9991:59)
+    at PlaywrightServer.setTimeout (c:\ProgramData\robocorp\ht\626b74d_b1f3c24_1c0bc041\lib\site-packages\Browser\wrapper\index.js:10237:57)
+    at handleUnary (c:\ProgramData\robocorp\ht\626b74d_b1f3c24_1c0bc041\lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:852:17)
+    at processTicksAndRejections (node:internal/process/task_queues:96:5)
+=============================================================
+{"level":30,"time":"2024-11-14T20:49:24.164Z","pid":28348,"hostname":"TIBROS","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-14T20:49:24.164Z","pid":28348,"hostname":"TIBROS","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-14T20:49:24.171Z","pid":28348,"hostname":"TIBROS","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2024-11-14T20:49:24.171Z","pid":28348,"hostname":"TIBROS","msg":"End of node method getBrowserCatalog"}

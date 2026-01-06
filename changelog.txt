@@ -1,0 +1,6 @@
+#Robo criado dia 19/02/2024
+- Passando para testes na plataforma Robocorp, atém então nos testes locais está tudo normal.
+
+#Robo colocado em produção no dia 08/03/25
+-Robo funcionando perfeitamente, apenas o seu processo é demorado para evitar qualquer travamento por parte de sistema.
+
